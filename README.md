@@ -162,5 +162,7 @@ Altitude is calculated using a reference sea-level pressure. It is an estimate, 
 This project is provided for educational and demonstration purposes. You may adapt it for learning and non-commercial projects with appropriate attribution.
 
 ---
+![ESP32 Wi-Fi Smart Weather Monitoring Station - Rajan Robotics](ESP32_WiFi_Smart_Weather_Monitoring_Station.png)
+---
 
 **Rajan Robotics – Vision to Reality**
